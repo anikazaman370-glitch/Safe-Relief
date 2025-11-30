@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:padding="20dp">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📱 Send Emergency SOS"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#D32F2F"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="30dp" />
+
+    <!-- Phone Number Section -->
+    <TextView
+        android:id="@+id/phoneLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Emergency Contact Number:"
+        android:textSize="16sp"
+        android:textColor="#333333"
+        android:textStyle="bold"
+        android:layout_below="@id/titleText"
+        android:layout_marginTop="20dp" />
+
+    <EditText
+        android:id="@+id/phoneNumberInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/phoneLabel"
+        android:layout_marginTop="10dp"
+        android:hint="Enter phone number (e.g., +8801XXXXXXXXX)"
+        android:inputType="phone"
+        android:padding="15dp"
+        android:background="@android:drawable/edit_text"
+        android:textSize="16sp" />
+
+    <!-- Message Section -->
+    <TextView
+        android:id="@+id/messageLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Emergency Message:"
+        android:textSize="16sp"
+        android:textColor="#333333"
+        android:textStyle="bold"
+        android:layout_below="@id/phoneNumberInput"
+        android:layout_marginTop="25dp" />
+
+    <EditText
+        android:id="@+id/messageInput"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_below="@id/messageLabel"
+        android:layout_marginTop="10dp"
+        android:hint="Your emergency message..."
+        android:inputType="textMultiLine"
+        android:gravity="top|start"
+        android:padding="15dp"
+        android:background="@android:drawable/edit_text"
+        android:textSize="14sp"
+        android:scrollbars="vertical" />
+
+    <!-- Info Text -->
+    <TextView
+        android:id="@+id/infoText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/messageInput"
+        android:layout_marginTop="15dp"
+        android:text="⚠️ This will send an SMS to the emergency contact with your location details."
+        android:textSize="12sp"
+        android:textColor="#666666"
+        android:textStyle="italic"
+        android:gravity="center" />
+
+    <!-- Buttons Container -->
+    <LinearLayout
+        android:id="@+id/buttonContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="20dp"
+        android:gravity="center">
+
+        <!-- Back Button -->
+        <Button
+            android:id="@+id/backButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="← Back"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:background="#757575"
+            android:padding="15dp"
+            android:layout_marginEnd="10dp"
+            android:textStyle="bold" />
+
+        <!-- Send SOS Button -->
+        <Button
+            android:id="@+id/sendSOSButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="🆘 SEND SOS"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:background="#D32F2F"
+            android:padding="15dp"
+            android:layout_marginStart="10dp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</RelativeLayout>
